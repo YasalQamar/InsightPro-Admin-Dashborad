@@ -1,0 +1,99 @@
+/* print.css — pure black & white print layout */
+
+@media print {
+  /* Layout single column */
+  .dashboard-container {
+    display: block;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: none !important;
+    background: #fff !important;  /* white background */
+    color: #000 !important;       /* black text */
+  }
+
+  /* Hide interactive controls */
+  .menu-toggle,
+  .theme-toggle-label,
+  #sidebar-toggle,
+  #theme-toggle {
+    display: none !important;
+  }
+
+  /* Sidebar and header simplified */
+  .sidebar,
+  .header {
+    display: block;
+    position: static;
+    width: 100%;
+    background: #fff !important;  /* white background */
+    color: #000 !important;       /* black text */
+    box-shadow: none !important;
+    border: 1px solid #000 !important;
+    padding: 8px;
+  }
+
+  .sidebar-nav ul {
+    display: flex;
+    gap: 12px;
+    padding: 6px 0;
+    margin: 0;
+  }
+  .nav-item {
+    color: #000 !important;
+    background: transparent !important;
+    padding: 0;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+  .nav-icon {
+    display: none !important;
+  }
+
+  /* Cards & sections */
+  .kpi-card,
+  .chart-container,
+  .form-section,
+  .card {
+    background: #fff !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    border: 1px solid #000 !important;
+    padding: 6px 0;
+  }
+  .main-content {
+    padding: 0;
+    background: #fff !important;
+    box-shadow: none !important;
+  }
+
+  /* Charts: bars black only */
+  .bar-chart,
+  .circular-progress {
+    background: transparent !important;
+    color: #000 !important;
+    border: 1px solid #000 !important;
+  }
+  .bar {
+    background: #000 !important;   /* solid black bars */
+  }
+  .circular-progress {
+    background: transparent !important;
+    border: 2px solid #000 !important;
+  }
+
+  /* Avoid page breaks in key sections */
+  .kpi-card,
+  .kpi-cards,
+  .form-section {
+    page-break-inside: avoid;
+  }
+
+  /* Base print settings */
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 12pt;
+    line-height: 1.3;
+  }
+}
